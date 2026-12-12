@@ -1,0 +1,6 @@
+{
+  "name": "PhishLens PK",
+  "description": "AI-assisted phishing detection platform helping users inspect suspicious messages and URLs before clicking or sharing sensitive information.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
