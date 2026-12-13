@@ -218,8 +218,7 @@ export function LandingPage({ onNavigate }: LandingPageProps) {
                     Why checking messages and links matters in Pakistan
                   </h3>
                   <p className="text-sm text-slate-300 leading-relaxed mt-3">
-                    Background research informing PhishLens PK highlights how everyday financial and
-                    messaging channels are targeted:
+                    Reports from Pakistani agencies and academic research show that everyday financial and messaging channels are heavily targeted.
                   </p>
 
                   <dl className="mt-6 space-y-5 border-t border-navy-700 pt-5">
@@ -228,8 +227,7 @@ export function LandingPage({ onNavigate }: LandingPageProps) {
                         ~47%
                       </dt>
                       <dd className="text-sm text-slate-300 mt-1 leading-relaxed">
-                        Approximate share of financial fraud within the cited cyber-complaint category
-                        breakdown.
+                        Share of reported cybercrime complaints that are financial fraud, according to an NCCIA briefing reported in September 2026.
                       </dd>
                     </div>
                     <div>
@@ -237,8 +235,7 @@ export function LandingPage({ onNavigate }: LandingPageProps) {
                         &gt;60%
                       </dt>
                       <dd className="text-sm text-slate-300 mt-1 leading-relaxed">
-                        Combined share of financial fraud, loan-app blackmail, and social-media or
-                        WhatsApp extortion in the reported grouping.
+                        Combined share of financial fraud, loan-app blackmail, and social-media or WhatsApp extortion in complaints reported by NCCIA and FIA, as reported by the Express Tribune in November 2026.
                       </dd>
                     </div>
                     <div>
@@ -246,18 +243,14 @@ export function LandingPage({ onNavigate }: LandingPageProps) {
                         Messaging reach &amp; impersonation URL gaps
                       </dt>
                       <dd className="text-sm text-slate-300 mt-1 leading-relaxed">
-                        WhatsApp sees substantial estimated messaging activity in Pakistan, while
-                        reported blocking rates for impersonation URLs lag behind overall URL
-                        blocking—making user verification before clicking essential.
+                        PTA reports that Pakistan has around 100 million WhatsApp accounts, sending 12 billion messages daily (November 2026). This gives scammers a huge audience. Research also shows that new phishing links can bypass security blocklists. A 2024 study found that existing protection detected only about 10% of login-based phishing sites within the first hour. This makes checking messages and links before clicking essential.
                       </dd>
                     </div>
                   </dl>
                 </div>
 
                 <p className="mt-6 pt-4 border-t border-navy-700 text-xs text-slate-400 leading-relaxed">
-                  Context note: Figures summarize cited external complaint and blocking reports with
-                  varying evidence grades and limitations; they do not represent PhishLens PK
-                  detection accuracy.
+                  Context note: These figures come from external complaint reports, official statements and academic research, and their quality varies. They describe the wider problem and are not PhishLens PK detection results.
                 </p>
               </div>
             </div>
